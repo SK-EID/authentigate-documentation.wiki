@@ -1,7 +1,6 @@
 # Authentigate wiki
 
-
-MID REST interface offers the entry point for Mobile-ID authentication and signing. REST API is modern and easy. There are 3 methods: initiate authentication or signing and retrieve signing certificate. 
+Authentigate is a scalable authentication gateway enabling secure integration with identity providers and services. It also facilitates sharing attributes about end-users, including support for anonymous use cases. This wiki provides essential guides and resources to help you configure and use Authentigate effectively.
 
 1. [Authentigate documentation](https://github.com/SK-EID/authentigate-documentation)
 2. [Environment technical parameters](https://github.com/SK-EID/authentigate-documentation/wiki/Environment-technical-parameters)
