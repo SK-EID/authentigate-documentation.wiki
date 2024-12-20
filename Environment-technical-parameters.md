@@ -17,7 +17,7 @@
 | IP address | 91.223.243.17            |
 
 
-* Add Authentigate to your e-service! [Order now!](https://sk.ee/en/services/authentigate/)  
+* Add Authentigate to your e-service! [Order now!](https://www.skidsolutions.eu/services/authentigate/)  
 
 # DEMO
 
