@@ -5,7 +5,6 @@ Authentigate offers two options for testing in the demo environment:
 1. **Explore the user experience (UX/UI)**
 2. **Integrate your system for technical testing**
 
----
 
 ## Option 1: View UX and UI in Demo Environment
 
@@ -37,7 +36,6 @@ Try out the Authentigate flow and user experience directly in your browser — n
 
 > You can also [create your own Smart-ID demo account](https://github.com/SK-EID/smart-id-documentation/wiki/Smart-ID-demo#getting-started) if needed.
 
----
 
 ## Option 2: Test Integration with Demo Environment
 
@@ -59,8 +57,6 @@ If you want to test how Authentigate works within your own system setup, we supp
 5. Set up the integration between your test system and our demo environment.
 
 6. Start testing using section [3. API Specifications](https://github.com/SK-EID/acs-documentation?tab=readme-ov-file#3-api-specifications).
-
----
 
 ### Demo Accounts and Technical Parameters
 
