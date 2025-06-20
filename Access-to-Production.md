@@ -5,7 +5,7 @@
 To integrate with the live environment, follow these steps:
 
 1. **Request access** via our e-service portal:  
-   [e-Service Portal] (https://portal.skidsolutions.eu/order/authentication-signing?tab=authentigate)  
+   [e-Service Portal](https://portal.skidsolutions.eu/order/authentication-signing?tab=authentigate)  
 
 2. **Choose a suitable pricing plan** based on your usage and business needs.
 
