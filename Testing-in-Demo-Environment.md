@@ -44,8 +44,7 @@ If you want to test how Authentigate works within your own system setup, we supp
 ### Steps to Get Started
 
 1. Request demo access via our e-service portal:  
-   [https://portal.skidsolutions.eu/order?tab=smart-id](https://portal.skidsolutions.eu/order?tab=smart-id)  
-   *(Correct link as of June 20)*
+   [e-Service Portal](https://portal.skidsolutions.eu/order/authentication-signing?tab=authentigate)  
 
 2. Select the **"Demo Plan"** (free of charge).
 
