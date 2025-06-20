@@ -16,5 +16,5 @@ Authentigate is designed to be easy to integrate, secure by design and scalable 
 1. [Authentigate Overview](https://github.com/SK-EID/authentigate-documentation/wiki/Authentigate-Overview)
 2. [Testing in Demo Environment](https://github.com/SK-EID/authentigate-documentation/wiki/Testing-in-Demo-Environment)
 3. [Access to Production](https://github.com/SK-EID/authentigate-documentation/wiki/Access-to-Production)
-4. [Authentigate documentation](https://github.com/SK-EID/authentigate-documentation)
+4. [Technical Specification](https://github.com/SK-EID/authentigate-documentation)
 5. [Environment technical parameters](https://github.com/SK-EID/authentigate-documentation/wiki/Environment-technical-parameters)
