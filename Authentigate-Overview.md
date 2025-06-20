@@ -30,19 +30,19 @@ Authentigate allows e-services to request the following **user attributes**:
 
 | Country   | Smart-ID | Mobile-ID | ID-Card |
 |-----------|----------|-----------|---------|
-| Estonia   | ✅       | ✅       | ✅      |
+| Estonia   | ✅       |    ✅    |    ✅   |
 | Latvia    | ✅       |           |         |
-| Lithuania | ✅       | ✅       |          |
+| Lithuania | ✅       |    ✅    |         |
 | Belgium   | ✅       |           |         |
 
 
 ## Where Can I Try or Integrate Authentigate?
 
 - **Try the Demo**  
-  See how the user flow works here: [Demo Page](LINK_TO_DEMO_PAGE)
+  See how the user flow works here: [Testing in Demo](https://github.com/SK-EID/authentigate-documentation/wiki/Testing-in-Demo-Environment)
 
 - **Integrate with Production**  
-  Step-by-step instructions: [Production Access](LINK_TO_PRODUCTION_PAGE)
+  Step-by-step instructions: [Access to Production](https://github.com/SK-EID/authentigate-documentation/wiki/Access-to-Production)
 
 ## Authentication Methods
 
