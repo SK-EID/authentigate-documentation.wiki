@@ -29,11 +29,11 @@ Authentigate allows e-services to request the following **user attributes**:
 ## Supported Identity Verification Methods
 
 | Country   | Smart-ID | Mobile-ID | ID-Card |
-|-----------|--------------------------------|
-| Estonia   | ✅       |    ✅    |   ✅   |
-| Latvia    | ✅       |          |         |
-| Lithuania | ✅       |     ✅   |         |
-| Belgium   | ✅       |          |         |
+|-----------|----------|-----------|---------|
+| Estonia   | ✅       | ✅       | ✅      |
+| Latvia    | ✅       |           |         |
+| Lithuania | ✅       | ✅       |          |
+| Belgium   | ✅       |           |         |
 
 
 ## Where Can I Try or Integrate Authentigate?
