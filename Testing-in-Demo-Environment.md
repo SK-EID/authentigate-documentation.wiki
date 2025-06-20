@@ -3,10 +3,10 @@ Authentigate offers two options for testing in the demo environment:
 1. Explore the user experience (UX/UI)
 2. Integrate your system for technical testing
 
-# Option 1: View UX and UI in Demo Environment
+## Option 1: View UX and UI in Demo Environment
 Try out the Authentigate flow and user experience directly in your browser - no registration needed.
 
-How to Try It:
+### How to Try It:
 Open the demo client page: https://oidc.demo.sk.ee/sample-rp/
 
 Set the parameters on the demo page:
