@@ -20,8 +20,8 @@ Try out the Authentigate flow and user experience directly in your browser — n
    - **Age comparator** – used when `age_over` or `age_under` are selected
    - **Language** – choose your preferred language
    - **Demo client** – select the client setup to simulate:
-  -- **alco123** – test age verification (e.g., for alcohol purchase)
-  -- **bank321** – test authentication (e.g., for logging in)
+      - **alco123** – test age verification (e.g., for alcohol purchase)
+      - **bank321** – test authentication (e.g., for logging in)
 
 3. Choose an authentication method:
    - [Smart-ID Demo Accounts](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters#test-accounts-for-automated-testing)  
