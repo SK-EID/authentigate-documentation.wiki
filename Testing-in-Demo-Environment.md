@@ -63,4 +63,4 @@ If you want to test how Authentigate works within your own system setup, we supp
 - [Mobile-ID Test Accounts](https://github.com/SK-EID/MID/wiki/Test-number-for-automated-testing-in-DEMO)
 - Full list of [Demo Environment Technical Parameters](https://github.com/SK-EID/authentigate-documentation/wiki/Environment-technical-parameters)
 
-> You can also [create your own Smart-ID demo account](https://github.com/SK-EID/smart-id-documentation/wiki/Smart-ID-demo#getting-started).
+> You can also [create your own Smart-ID demo account](https://github.com/SK-EID/smart-id-documentation/wiki/Smart-ID-demo#getting-started) - NB! Smart-ID Basic (NQ) accounts do not function with Authentigate, so please use Smart-ID Qualified (Q) accounts for testing
