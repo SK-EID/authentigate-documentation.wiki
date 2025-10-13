@@ -25,12 +25,7 @@ Try out the Authentigate flow and user experience directly in your browser — n
 
 3. Choose an authentication method:
    - [Smart-ID Demo Accounts](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters#test-accounts-for-automated-testing)  
-     Example:  
-     Personal number (Lithuania): `50001029996`
    - [Mobile-ID Demo Accounts](https://github.com/SK-EID/MID/wiki/Test-number-for-automated-testing-in-DEMO)  
-     Example:  
-     Mobile: `+372 00000766`  
-     Personal number: `60001019906`
 
 4. Start the authentication process. When the verification code appears, wait a few seconds — after successful authentication, you’ll be redirected to the demo client page.
 
